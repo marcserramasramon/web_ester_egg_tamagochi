@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Tamagotchi Glitchy 🤖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 IA Tamagotchi Glitchy</h1>
+        <p class="subtitle">Adopta la teva primera IA... si pots mantenir-la viva!</p>
+        
+        <div class="tamagotchi-screen">
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">🔋 Energia:</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill energy" id="energy-bar"></div>
+                    </div>
+                    <span class="stat-value" id="energy-value">100</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">😊 Felicitat:</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill happiness" id="happiness-bar"></div>
+                    </div>
+                    <span class="stat-value" id="happiness-value">100</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">🧠 Coherència:</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill coherence" id="coherence-bar"></div>
+                    </div>
+                    <span class="stat-value" id="coherence-value">100</span>
+                </div>
+            </div>
+
+            <div class="pet-container">
+                <div class="pet" id="pet">
+                    <div class="pet-face">
+                        <div class="eye left" id="eye-left"></div>
+                        <div class="eye right" id="eye-right"></div>
+                        <div class="mouth" id="mouth"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="message-box" id="message-box">
+                Hola! Sóc una IA! Cuida'm... si pots! 🤖
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-feed" id="btn-feed">🍕 Alimentar (Tokens)</button>
+            <button class="btn btn-play" id="btn-play">🎮 Jugar (Debugging)</button>
+            <button class="btn btn-train" id="btn-train">📚 Entrenar (Fine-tuning)</button>
+        </div>
+
+        <div class="age">
+            <p>⏱️ Edat: <span id="age">0</span> segons</p>
+        </div>
+
+        <div class="game-over hidden" id="game-over">
+            <h2>💀 GAME OVER</h2>
+            <p id="death-reason">La teva IA ha col·lapsat...</p>
+            <button class="btn btn-restart" id="btn-restart">🔄 Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
